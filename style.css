@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('BG/BG1.png');
+    background-color: black; 
+    background-size: cover;
+    margin: 0;
+    min-height: 100dvh;
+}
+
+nav {
+    width: 100%;
+    padding: 1rem 5%;
+    background: white;
+    margin-bottom: 2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 100;
+    font-family: "Cormorant Garamond", serif;
+    margin-right: auto;
+}
+
+.navlinks {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.navlinks li a {
+    position:relative;
+    font-size: 1.05rem;
+    color: black;
+    font-family: "ROBOTO";
+    transition: 0.2s;
+}
+
+.navlinks li a:hover {
+    color: rgb(6, 5, 5);
+    text-shadow: 0px 0px 15px rgb(89, 89, 89);
+
+}
+.cart {
+    display: flex;
+}
+.cartimg {
+    width: 50px;
+    margin-left: 50px;
+}
+
+.btn {
+    padding: 0.5rem 1.5rem;
+    border-style: none;
+    background-color: white;
+    font-family: "ROBOTO";
+    font-size: large;
+}
