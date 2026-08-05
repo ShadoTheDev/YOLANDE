@@ -1,66 +1,174 @@
-*{
+/* Background */
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+:root {
+    /* Industrial Brutalist Color Palette */
+    --black: #0A0A0A;
+    --steel: #404040;
+    --light-gray: #A8A8A8;
+    --white: #F5F5F5;
+    --border: #1A1A1A;
+}
+
+/* Typography */
 body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--black);
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden; 
+}
+.hero {
+    height: calc(100vh - 50px); /* Adjust based on navbar height */
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-bg {
     background-image: url('BG/BG1.png');
-    background-color: black; 
+    background-repeat: no-repeat;
+    background-position: center;
     background-size: cover;
-    margin: 0;
-    min-height: 100dvh;
-}
 
-nav {
+
+    position: absolute; 
+    top: 0;
+    left: 0;
     width: 100%;
-    padding: 1rem 5%;
-    background: white;
-    margin-bottom: 2rem;
+    height: 100%;
+    z-index: 1;
+}
 
-    display: flex;
+.container {
+max-width: 1200px;
+    margin: 0 auto;   
+    padding: 0 20px;
+}
+
+
+/* NAVBAR */
+.Navbar {
+    background-color: white;
+    padding: 10px 20px;
+    justify-content: space-between;
     align-items: center;
-    justify-content: flex-end;
-}
-
-.logo {
-    font-size: 1.8rem;
-    font-weight: 100;
-    font-family: "Cormorant Garamond", serif;
-    margin-right: auto;
-}
-
-.navlinks {
-    list-style: none;
     display: flex;
-    gap: 2rem;
-}
-
-.navlinks li a {
-    position:relative;
-    font-size: 1.05rem;
+    background-attachment: fixed;
     color: black;
-    font-family: "ROBOTO";
-    transition: 0.2s;
+    position: sticky;
+
+    top: 0;
+    z-index: 1000;
 }
 
-.navlinks li a:hover {
-    color: rgb(6, 5, 5);
-    text-shadow: 0px 0px 15px rgb(89, 89, 89);
-
-}
-.cart {
+.MenuButtons {
     display: flex;
+    gap: 15px;
+    align-items: center;
 }
-.cartimg {
-    width: 50px;
-    margin-left: 50px;
+.YOLANDE {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
 }
 
 .btn {
-    padding: 0.5rem 1.5rem;
-    border-style: none;
-    background-color: white;
-    font-family: "ROBOTO";
-    font-size: large;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
 }
+
+.SHOP {
+    margin-left: 45px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+}
+
+/* Navbar Hover */
+
+
+.btn:hover {
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.62);
+    cursor: pointer;
+}
+
+.SHOP:hover {
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.42);
+    cursor: pointer;
+}
+
+/* Product Preview */
+
+.Featured {
+    padding: 5rem 0;
+    background: var(--white);
+    position: relative;
+}
+
+.Perfume-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+
+}
+
+.Perfume-Card {
+    
+    padding: 30px;                     
+    border: 1px solid var(--black);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    
+    width: 100%;
+    max-width: 400px;                  
+    
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center;
+
+    
+    clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px));
+}
+
+.PerfumeIcon {
+    width: 100%;                       
+    max-width: 1000px;                  
+    height: auto;
+    object-fit: contain;
+}
+.ItemName {
+    color: black;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+}
+
+/* Footer */
+footer {
+    padding: 2rem 0;
+    background: var(--black);
+    position: relative;
+}
+.SocialList {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 15px;               
+    margin-top: 10px;
+}
+
+.SocialList a {
+    color: var(--white);
+    font-size: 24px;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.SocialList a:hover {
+    opacity: 0.7;
+}
+
