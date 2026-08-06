@@ -52,7 +52,7 @@ max-width: 1200px;
 
 /* NAVBAR */
 .Navbar {
-    background-color: white;
+    background-color: #f5f5f5ea;
     padding: 10px 20px;
     justify-content: space-between;
     align-items: center;
@@ -73,17 +73,43 @@ max-width: 1200px;
 .YOLANDE {
     font-family: 'Cormorant Garamond', serif;
     font-size: 30px;
+    transition: 0.15s;
 }
 
 .btn {
     font-family: 'Roboto', sans-serif;
     font-size: 20px;
+    transition: 0.25s;
+    border: none;
+
 }
 
 .SHOP {
     margin-left: 45px;
     font-family: 'Roboto', sans-serif;
     font-size: 20px;
+    transition: 0.15s;
+    border: none;
+}
+
+.Login {
+    border: none;
+    background-color: var(--black);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+.Login:hover {
+    color: #f5f5f5a8;
+}
+
+.Login:active {
+    background-color: #F5F5F5;
+    color: #0A0A0A;
 }
 
 /* Navbar Hover */
@@ -97,6 +123,89 @@ max-width: 1200px;
 .SHOP:hover {
     text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.42);
     cursor: pointer;
+}
+
+
+/* Product Popup Modal */
+.modal {
+    border: none;
+    border-radius: 8px;
+    padding: 2rem;
+    width: 80vw;
+    height: 90vh;
+    max-width: 900px;
+    max-height: 700px;
+    background-color: rgb(255, 252, 252);
+    color: var(--white);
+    margin: auto;
+    
+    
+
+    /* Closed state (Exit Animation Target) */
+    opacity: 0;
+    transform: scale(0.85);
+    transition: 
+        opacity 0.3s ease, 
+        transform 0.3s ease, 
+        overlay 0.3s allow-discrete, 
+        display 0.3s allow-discrete;
+}
+
+/* Open State */
+.modal[open] {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Entry Animation Starting Point */
+@starting-style {
+    .modal[open] {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+}
+
+/* Backdrop Fade Animations */
+.modal::backdrop {
+    background-color: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+    transition: 
+        background-color 0.3s ease, 
+        backdrop-filter 0.3s ease, 
+        overlay 0.3s allow-discrete, 
+        display 0.3s allow-discrete;
+}
+
+.modal[open]::backdrop {
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(4px);
+}
+
+@starting-style {
+    .modal[open]::backdrop {
+        background-color: rgba(0, 0, 0, 0);
+        backdrop-filter: blur(0px);
+    }
+}
+
+/* Modal Elements */
+
+.CloseBtn {
+    padding: 10px 15px;
+    color: #0A0A0A;
+    font-weight: bolder;
+    border-radius: 8px ;
+    border: none;
+    box-shadow: 2px 2px 5px #0a0a0a47;
+    cursor: pointer;
+    text-align: center;
+
+}
+.CloseBtn:hover {
+    background-color: rgba(249, 246, 246, 0.238);
+}
+.CloseBtn:active {
+    background-color: gray;
 }
 
 /* Product Preview */

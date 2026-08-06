@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title> My Portfolio</title>
+        <title> YOLANDE s</title>
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,16 +13,18 @@
         <nav class="Navbar">
             <div class="YOLANDE"> YOLANDE </div>
             <div class="MenuButtons">
-                <p class="btn"> HOME </p>
-                <p class="btn"> PRODUCTS </p>
-                <p class="btn"> CONTACT </p>
-                <p class="SHOP"><i class="fa-solid fa-cart-shopping"> </i> Cart </p>
+                <button class="btn"> HOME </button>
+                <button class="btn" id="open-window"> PRODUCTS </button>
+                <button class="btn"> CONTACT </button>
+                <button class="SHOP"><i class="fa-solid fa-cart-shopping"> </i> Cart </button>
+                <button class="Login"> LOGIN </button>
             </div>
         </nav>
 
         <section class="hero">
             <div class="hero-bg"></div>
         </section>
+
 
         <section class="Featured">
             <div class="container">
@@ -63,4 +65,50 @@
         </footer>
 
     </body>
+    <dialog id="product-modal" class="modal">
+        <div class="modal-content">
+            <button class="CloseBtn" id="close-window" aria-label="Close modal"> X </button>
+            <div class="container">
+                <div class="Perfume-grid">
+                    <div class="Perfume-Card">
+                        <img class="PerfumeIcon" src="ICONS/UntamedIcon.png">
+                        <p class="ItemName"> UNTAMED</p>
+                        <p class="ItemName"> 25 ML</p>
+                        <p class="ItemName"> Eau De Parfum</p> 
+                    </div>
+                    <div class="Perfume-Card">
+                        <img class="PerfumeIcon" src="ICONS/GroundedIcon.png">
+                        <p class="ItemName"> Grounded</p>
+                        <p class="ItemName"> 30 ML</p>
+                        <p class="ItemName"> Eau De Parfum</p> 
+                    </div>
+                    <div class="Perfume-Card">
+                        <img class="PerfumeIcon" src="ICONS/TrixieIcon.png">
+                        <p class="ItemName"> Trixie</p>
+                        <p class="ItemName"> 50 ML</p>
+                        <p class="ItemName"> Eau De Parfum</p> 
+                    </div>
+                    <div class="Perfume-Card">
+                        <img class="PerfumeIcon" src="ICONS/M101Icon.png">
+                        <p class="ItemName"> M101</p>
+                        <p class="ItemName"> 50 ML</p>
+                        <p class="ItemName"> Eau De Parfum</p> 
+                    </div>
+                    <div class="Perfume-Card">
+                        <img class="PerfumeIcon" src="ICONS/M102Icon.png">
+                        <p class="ItemName"> M102</p>
+                        <p class="ItemName"> 50 ML</p>
+                        <p class="ItemName"> Eau De Parfum</p> 
+                    </div>
+                    <div class="Perfume-Card">
+                        <img class="PerfumeIcon" src="ICONS/M103Icon.png">
+                        <p class="ItemName"> M103</p>
+                        <p class="ItemName"> 50 ML</p>
+                        <p class="ItemName"> Eau De Parfum</p> 
+                    </div>
+                </div>
+            </div>
+        </div>
+</dialog>
+    <script src="script.js"></script>
 </html>
