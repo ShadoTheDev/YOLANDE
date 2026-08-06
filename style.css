@@ -81,6 +81,7 @@ max-width: 1200px;
     font-size: 20px;
     transition: 0.25s;
     border: none;
+    background-color: transparent;
 
 }
 
@@ -138,8 +139,6 @@ max-width: 1200px;
     background-color: rgb(255, 252, 252);
     color: var(--white);
     margin: auto;
-    
-    
 
     /* Closed state (Exit Animation Target) */
     opacity: 0;
